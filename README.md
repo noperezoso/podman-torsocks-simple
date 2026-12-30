@@ -1,2 +1,2 @@
-# podman-torsocks-simple
+# torsocks-simple
 Simple podman deploy script for tor SOCKS proxy
