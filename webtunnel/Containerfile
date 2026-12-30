@@ -1,0 +1,3 @@
+FROM torsocks-simple
+
+COPY --chown=tor:tor --chmod=0644 torrc /etc/tor/torrc

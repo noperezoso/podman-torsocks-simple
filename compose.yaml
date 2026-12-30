@@ -1,0 +1,21 @@
+services:
+  snowflake:
+    build:
+      context: ./snowflake
+      dockerfile: Containerfile
+    image: localhost/torsocks-simple-snowflake:latest
+    ports: ["9250:9050"]
+
+  obfs4:
+    build:
+      context: ./obfs4
+      dockerfile: Containerfile
+    image: localhost/torsocks-simple-obfs4:latest
+    ports: ["9350:9050"]
+
+  webtunnel:
+    build:
+      context: ./webtunnel
+      dockerfile: Containerfile
+    image: localhost/torsocks-simple-webtunnel:latest
+    ports: ["9450:9050"]
